@@ -54,12 +54,15 @@ Pino, tüccarların konaklaması için kurulmuş sonrasında büyümüş olan bi
 ![](https://github.com/cemkeylan/DnD/blob/master/maps/Jinzhou_Pino.png)
 
 **Hanamura Bölgesi**
+
 Hanamura, Jinzhou'nun yerlisi olan halkın yaşadığı orta halli bir bölgedir.
 
 **Senjen Bölgesi**
+
 Senjen bölgesi pazar çalışanlarının konaklaması için hazırlanmış bir lojman bölgesidir.
 
 **Cyan Gölü**
+
 Cyan Gölü, ortasında antik bir mezar bulunduran bir adacığa ev sahipliği eder. Antik mezarın çok yaşlı bir büyücünün küçükken hastalıktan ölen kızı için yaptırdığı söylenir.
 
 ### Nettia
