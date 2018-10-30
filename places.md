@@ -41,6 +41,27 @@ Chan krallığı savaş teçhizatı satarak gelir elde eden bir krallıktır. Hi
 
 Jinzhou, Dük Aranas tarafından yönetilen bir şehir. Chan ne kadar savaş yanlısı ise Jinzhou da o kadar savaş yanlısı olmayan bir halka ve yöneticilere sahptir.
 
+![](https://github.com/cemkeylan/DnD/blob/master/maps/Jinzhou.png)
+
+**Kinaku Bölgesi**
+
+Kinaku, Jinzhou şehrinin en zengin insanlarının bulunduğu bölgesidir. [Galene'nin](./pantheons#galene) tapınağı da burada bulunmaktadır.
+
+**Pino Bölgesi**
+
+Pino, tüccarların konaklaması için kurulmuş sonrasında büyümüş olan bir kasabadır.
+
+![](https://github.com/cemkeylan/DnD/blob/master/maps/Jinzhou_Pino.png)
+
+**Hanamura Bölgesi**
+Hanamura, Jinzhou'nun yerlisi olan halkın yaşadığı orta halli bir bölgedir.
+
+**Senjen Bölgesi**
+Senjen bölgesi pazar çalışanlarının konaklaması için hazırlanmış bir lojman bölgesidir.
+
+**Cyan Gölü**
+Cyan Gölü, ortasında antik bir mezar bulunduran bir adacığa ev sahipliği eder. Antik mezarın çok yaşlı bir büyücünün küçükken hastalıktan ölen kızı için yaptırdığı söylenir.
+
 ### Nettia
 
 Chan tarafından ele geçirilmeden önce Nettia krallığı, denizcilik ve deniz ticareti ile uğraşan bir burjuva krallığıydı. Yüksek vergilerinden dolayı fakir halkın çok kötü şartlar altında yaşadığı bir krallıktı. Yıkılışından 2 yıl önce tüm limanlarının Elrond Elrondoğlu ve yoldaşları tarafından bombalanmasına kadar Kojetus'un en zengin ve varlıklı krallığıydı.

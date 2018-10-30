@@ -1,27 +1,47 @@
 # B'raan Tanrıları
 
-### Nötr Tanrılar
+## Nötr Tanrılar
 
-Galene - Yaşam ve Ölüm Tanrıçası
+### Galene
 
-Dhilzotz - Şans Tanrısı
+Yaşam ve Ölüm Tanrıçası
 
-Koli - Hırsızlık ve Şaka Tanrısı
+### Dhilzotz
 
-Tempus - Savaş Tanrısı
+Şans Tanrısı
 
-### İyi Tanrılar
+### Koli
 
-Pulliam - Bilgi Tanrıçası
+Hırsızlık ve Şaka Tanrısı
 
-Eaos - Koruma ve Barınma Tanrısı
+### Tempus
 
-Marok - Cesaret ve Fedakarlık Tanrısı
+Savaş Tanrısı
 
-### Zalim Tanrılar
+## İyi Tanrılar
 
-Schadenfreude - Sefalet ve Haz Tanrısı
+### Pulliam
 
-Ehsyn - Yıkım Tanrıçası
+Bilgi Tanrıçası
 
-Vihtarr - İntikam Tanrısı
+### Eaos
+
+Koruma ve Barınma Tanrısı
+
+### Marok
+
+Cesaret ve Fedakarlık Tanrısı
+
+## Zalim Tanrılar
+
+### Schadenfreude
+
+Sefalet ve Haz Tanrısı
+
+### Ehsyn
+
+Yıkım Tanrıçası
+
+### Vihtarr
+
+İntikam Tanrısı
