@@ -1,14 +1,25 @@
 # Önemli Yerler
+<!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
 
-[TOC]
+- [Önemli Yerler](#önemli-yerler)
+	- [Kojetus](#kojetus)
+		- [Hirmes](#hirmes)
+			- [Planten](#planten)
+			- [Unnsbak](#unnsbak)
+			- [Innsmouth](#innsmouth)
+		- [Chan](#chan)
+			- [Jinzhou](#jinzhou)
+		- [Nettia](#nettia)
+		- [Pullia](#pullia)
 
+<!-- /TOC -->
 ## Kojetus
 
 B'raan'ın iki kıtasından büyük olanı, 4 krallığın evi.
 
 ### Hirmes
 
-Kojetus'un en fakir krallığı, tarım ve hayvancılık üstüne yoğunlaşmış bir yapısı var. 
+Kojetus'un en fakir krallığı, tarım ve hayvancılık üstüne yoğunlaşmış bir yapısı var.
 
 #### Planten
 
@@ -37,4 +48,3 @@ Chan tarafından ele geçirilmeden önce Nettia krallığı, denizcilik ve deniz
 ### Pullia
 
 Bilgi ve akademi üzerine yönelmiş bir krallık olan Pullia, büyü bilimi üzerine yoğunlaşmıştı. Dolayısıyla gelir kaynağı da kurdukları okullardan gelmekteydi. İsmini bilgi tanrısı olan Pulliam'dan almıştır.
-
