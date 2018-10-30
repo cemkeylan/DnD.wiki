@@ -1,27 +1,27 @@
-# Pantheon of B'raan
+# B'raan Tanrıları
 
-### Neutral Gods
+### Nötr Tanrılar
 
-Galene - Goddess of Life and Death
+Galene - Yaşam ve Ölüm Tanrıçası
 
-Dhilzotz - God of Chance
+Dhilzotz - Şans Tanrısı
 
-Koli - God of Thieves and Trickery
+Koli - Hırsızlık ve Şaka Tanrısı
 
-Tempus - God of War
+Tempus - Savaş Tanrısı
 
-### Good alligned Gods
+### İyi Tanrılar
 
-Pulliam - God of Knowledge
+Pulliam - Bilgi Tanrıçası
 
-Eaos - God of Shelter and Protection
+Eaos - Koruma ve Barınma Tanrısı
 
-Marok - God of Courage and Self-Sacrifice
+Marok - Cesaret ve Fedakarlık Tanrısı
 
-### Evil alligned Gods
+### Zalim Tanrılar
 
-Schadenfreude - God of Misery and Pleasure
+Schadenfreude - Sefalet ve Haz Tanrısı
 
-Ehsyn - Goddess of Destruction
+Ehsyn - Yıkım Tanrıçası
 
-Vihtarr - God of Vengeance
+Vihtarr - İntikam Tanrısı
