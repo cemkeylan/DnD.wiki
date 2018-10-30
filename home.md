@@ -1,4 +1,4 @@
 # Kojetus' Salvation
 
-[Önemli Yerler](./places)
-[Session Özetleri](./sessions)
+### [Önemli Yerler](./places)
+### [Session Özetleri](./sessions)
