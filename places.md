@@ -1,10 +1,28 @@
 # Önemli Yerler
 
-[TOC]
+##### Table of Contents
+
+##### [Kojetus](#kojetus)
+
+##### 	[Hirmes](#hirmes)
+
+##### 		[Planten](#planten)
+
+##### 		[Unnsbak](#unnsbak)	
+
+##### 		[Innsmouth](#Innsmouth)
+
+##### 	[Chan](#Chan)
+
+##### 		[Jinzhou](#jinzhou)
+
+##### 	[Nettia](#nettia)
+
+##### 	[Pullia](#pullia)
 
 ## Kojetus
 
-En büyük kıta, 4 büyük krallığın evi.
+B'raan'ın iki kıtasından büyük olanı, 4 krallığın evi.
 
 ### Hirmes
 
@@ -29,3 +47,12 @@ Chan krallığı savaş teçhizatı satarak gelir elde eden bir krallıktır. Hi
 #### Jinzhou
 
 Jinzhou, Dük Aranas tarafından yönetilen bir şehir. Chan ne kadar savaş yanlısı ise Jinzhou da o kadar savaş yanlısı olmayan bir halka ve yöneticilere sahptir.
+
+### Nettia
+
+Chan tarafından ele geçirilmeden önce Nettia krallığı, denizcilik ve deniz ticareti ile uğraşan bir burjuva krallığıydı. Yüksek vergilerinden dolayı fakir halkın çok kötü şartlar altında yaşadığı bir krallıktı. Yıkılışından 2 yıl önce tüm limanlarının Elrond Elrondoğlu ve yoldaşları tarafından bombalanmasına kadar Kojetus'un en zengin ve varlıklı krallığıydı.
+
+### Pullia
+
+Bilgi ve akademi üzerine yönelmiş bir krallık olan Pullia, büyü bilimi üzerine yoğunlaşmıştı. Dolayısıyla gelir kaynağı da kurdukları okullardan gelmekteydi. İsmini bilgi tanrısı olan Pulliam'dan almıştır.
+
