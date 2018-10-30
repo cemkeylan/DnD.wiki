@@ -1,24 +1,6 @@
 # Önemli Yerler
 
-##### Table of Contents
-
-##### [Kojetus](#kojetus)
-
-##### 	[Hirmes](#hirmes)
-
-##### 		[Planten](#planten)
-
-##### 		[Unnsbak](#unnsbak)	
-
-##### 		[Innsmouth](#Innsmouth)
-
-##### 	[Chan](#Chan)
-
-##### 		[Jinzhou](#jinzhou)
-
-##### 	[Nettia](#nettia)
-
-##### 	[Pullia](#pullia)
+[TOC]
 
 ## Kojetus
 
