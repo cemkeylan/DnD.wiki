@@ -6,6 +6,7 @@
 	- [Session 1](#session-1)
 	- [Session 2](#session-2)
 	- [Session 3](#session-3)
+	- [Session 4](#session-4)
 
 <!-- /TOC -->
 
@@ -25,3 +26,8 @@ Sabah olmuştu ve kahramanlar uyandıklarında yerdeki kadını ayakta buldu. Ka
 **2018.10.26 Side Quest**
 
 Dük özel bir görev için Elrond ve Kitty'i çağırdı. Pino District'in 4 yöneticisinin kaçırıldığını söyleyen Dük onları bulup kurtarmaları için para teklif etti. Görevlerini kabul ettikten sonra Pino'ya yola çıktılar. Pino'da etrafı araştırırken Elrond, the Silver Flagon'un sahibi ile kavga etti. Bu sırada Cyan Gölünden bir çığlık sesi yükseldi. Bunu araştırmak için Gölün ortasındaki antik mezara yüzen Elrond sırtında sudan nefret eden Kitty'i taşıdı. Antik mezara vardıklarında mezardan başka hiçbir şey bulamadılar. Mezarın altında yaylı bir şey olduğunu Elrond farkedince mezarı kaydırdılar ve aşağı inen bir merdiven buldular. Merdivenden aşağı inince bir çalışma masası gördüler ve bu masada yöneticilerden birinin intihar mektubunu buldular. Etrafı araştırmaya devam eden Elrond ve Kitty en sonunda yöneticilerin tutulduğu odaya ulaştı, fakat çok geçti. Sadece yöneticilerden biri hayattaydı. Yöneticiyi de alıp kaleye geri döndüler. Silver Flagon'daki kavgayı duyan dük, bununla vakit kaybettikleri için daha az bir para ödülü verdi, ama en azından yöneticilerden birinin hayatta kalabilmiş olmasına sevindi.
+
+## Session 4
+**2018.11.02 - Ödül Avcıları**
+
+Hayatta kalan Pino yöneticisini sorgulayan Dük, kaçıranların Chan Kralı tarafından gönderilen paralı askerler olduğunu öğrendi. Dükün Krala olan sadakatını öğrenmek için onları sorgulayan ödül avcıları cevabını öğrenip başkente doğru yola çıkmıştır. Bunu öğrenen Dük yanına Sylvia, Elrond, ve Kitty'i alıp onlar ile birlikte buna engel olmak için yola çıktı. Yol üstündeyken eski bir ev ile karşılaştılar. Evin bahçesinde dolandıkları sırada içeriden çok tanıdık bir gülme sesi geldi ve içeri girdiklerinde bu sesin Paladin Merakor'a ait olduğunu anladılar. Fakat karşılarındaki Paladin değil, onun cesedi üzerinde yapıan bir büyüydü. Kahramanlar bir tuzağa düşürülmüştü ve kurtulana kadar savaştılar. Dük ağır yaralandı, fakat düşmanlarına karşı galip geldiler.
